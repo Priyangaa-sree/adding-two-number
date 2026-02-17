@@ -1,0 +1,9 @@
+a=10
+b=20
+print(a+b)
+
+#or
+
+a = int(input("enter the numvber"))
+b = int(input("enter the number"))
+print(a+b)
